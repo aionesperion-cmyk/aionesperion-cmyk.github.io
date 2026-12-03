@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connecting to MultiPost…</title>
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:560px;margin:15vh auto;padding:0 20px;color:#16181d}a{color:#4f46e5}</style>
+</head><body>
+<h1>Connecting to MultiPost…</h1>
+<p id="m">Sending you back to MultiPost on this computer.</p>
+<script>
+// TikTok sends the login code here; pass it on to the MultiPost app running on this PC.
+var target = 'http://localhost:8765/callback/tiktok' + location.search;
+document.getElementById('m').innerHTML =
+  'Sending you back to MultiPost on this computer. If nothing happens, make sure MultiPost is running, then <a href="' +
+  target.replace(/"/g, '%22') + '">click here</a>.';
+location.replace(target);
+</script>
+</body></html>
